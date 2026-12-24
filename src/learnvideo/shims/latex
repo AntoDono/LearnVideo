@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Shim used by `lv` during renders.
+# manimgl 1.7.2 passes `-no-pdf` (an xelatex-only flag) to `latex`. TeX Live ignores it,
+# MiKTeX aborts with "unknown option". Strip it and exec the real latex.
+SELF_DIR="$(cd "$(dirname "$0")" && pwd)"
+CLEAN_PATH="$(printf '%s' "$PATH" | tr ':' '\n' | grep -vxF "$SELF_DIR" | paste -sd: -)"
+args=()
+for a in "$@"; do
+  [[ "$a" == "-no-pdf" ]] || args+=("$a")
+done
+PATH="$CLEAN_PATH" exec latex "${args[@]}"

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" role="img" aria-labelledby="title">
+  <title id="title">Script segments drive animation and narration, combined into a captioned video</title>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#334055"/>
+    </pattern>
+    <linearGradient id="flow">
+      <stop stop-color="#55e6c1"/><stop offset="1" stop-color="#bda1ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="210" rx="18" fill="#101624"/>
+  <rect width="1000" height="210" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M210 105 H260 C300 105 285 55 325 55 H360 M260 105 C300 105 285 155 325 155 H360 M640 55 H675 C715 55 700 105 740 105 H790 M640 155 H675 C715 155 700 105 740 105" stroke="url(#flow)" stroke-width="3"/>
+    <path d="M781 97 l9 8 -9 8" stroke="#bda1ff" stroke-width="3"/>
+    <g fill="#192438" stroke="#41506a" stroke-width="1.5">
+      <rect x="28" y="37" width="182" height="136" rx="14"/>
+      <rect x="360" y="18" width="280" height="74" rx="14"/>
+      <rect x="360" y="118" width="280" height="74" rx="14"/>
+      <rect x="795" y="37" width="177" height="136" rx="14"/>
+    </g>
+    <g stroke="#55e6c1" stroke-width="4">
+      <path d="M91 68 h56 M91 81 h42 M91 94 h50"/>
+      <path d="M382 58 Q398 18 414 55 T446 52"/>
+    </g>
+    <path d="M384 151 v8 M394 143 v24 M404 134 v42 M414 147 v16 M424 139 v32 M434 145 v20 M444 152 v6" stroke="#bda1ff" stroke-width="4"/>
+    <rect x="849" y="59" width="69" height="45" rx="6" stroke="#bda1ff" stroke-width="3"/>
+    <path d="M877 70 v23 l18 -11 Z" fill="#bda1ff"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#f5f8ff">
+    <g text-anchor="middle">
+      <text x="119" y="133">Script</text><text x="884" y="133">Video</text>
+      <g font-size="16" font-weight="normal" fill="#bfcee5">
+        <text x="119" y="155">Markdown / JSON</text><text x="884" y="155">MP4 + SRT</text>
+      </g>
+    </g>
+    <text x="468" y="63">ManimGL</text><text x="454" y="162" font-size="18">Kokoro / ElevenLabs</text>
+  </g>
+</svg>

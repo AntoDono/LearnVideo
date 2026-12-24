@@ -1,0 +1,38 @@
+# Local video workspaces, including scripts, assets and paid voice caches
+/projects/
+
+# Media exported outside a workspace
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+*.m4v
+*.mp3
+*.wav
+*.m4a
+*.srt
+*.timeline.json
+
+# Local configuration
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+
+# Python
+.venv/
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+.ruff_cache/
+
+# Local speech models
+/.models/
+*.onnx
+voices-*.bin
